@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Keep these packages as native Node.js requires — not bundled by Turbopack.
-  // stripe: CJS module.exports pattern breaks under ESM interop bundling.
-  // mysql2: native C++ bindings must stay external.
+  output: "standalone",
+
+  // Keep these packages as native Node.js requires — not bundled by Next.js.
+  // stripe: CJS/module interop can cause bundling issues.
+  // mysql2: should remain a Node.js server dependency.
   serverExternalPackages: ["stripe", "mysql2"],
 };
 
