@@ -1,6 +1,6 @@
 import { getSession } from "@/lib/auth";
 import { db } from "@/lib/db";
-import { CheckCircle2, Clock, DollarSign, TrendingUp } from "lucide-react";
+import { CheckCircle2, Clock, DollarSign, TrendingUp } from "@/components/LucideIcons";
 
 export default async function AffiliateEarningsPage() {
   const session    = await getSession();

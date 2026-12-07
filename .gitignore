@@ -58,6 +58,7 @@ nul.txt
 *.swo
 *~
 .cache/
+.npm-cache/
 affiliate-platform/
 shopfy/
 .vscode/

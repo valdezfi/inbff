@@ -4,7 +4,7 @@ import { db } from "@/lib/db";
 import {
   DollarSign, MousePointer, ShoppingBag, TrendingUp,
   ArrowRight, Plus, ChevronRight, Sparkles, CheckCircle2, Clock,
-} from "lucide-react";
+} from "@/components/LucideIcons";
 
 export default async function AffiliateDashboard() {
   const session  = await getSession();

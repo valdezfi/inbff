@@ -10,7 +10,7 @@ import {
   ArrowLeft, Store, Percent, Settings,
   CheckCircle2, Clock, Link2, Package, Globe, Lock,
   ChevronRight, ExternalLink,
-} from "lucide-react";
+} from "@/components/LucideIcons";
 
 export default async function ProgramDetailPage({
   params,
@@ -106,6 +106,10 @@ export default async function ProgramDetailPage({
           </div>
 
           <div className="flex items-center gap-2 flex-wrap">
+            <Link href={`/dashboard/programs/${id}/sourcing`}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-2 text-xs font-semibold text-white hover:bg-indigo-700 transition-colors">
+              Find creators
+            </Link>
             <Link href={`/dashboard/programs/${id}/settings`}
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50 transition-colors card-shadow">
               <Settings className="h-3.5 w-3.5" /> Settings

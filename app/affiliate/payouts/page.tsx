@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import { getSession } from "@/lib/auth";
 import { db } from "@/lib/db";
 import AffiliatePayoutClient from "./AffiliatePayoutClient";
-import { Loader2 } from "lucide-react";
+import { Loader2 } from "@/components/LucideIcons";
 
 export default async function AffiliatePayoutsPage() {
   const session  = await getSession();

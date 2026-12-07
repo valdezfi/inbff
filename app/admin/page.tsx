@@ -10,7 +10,7 @@ import {
   ShieldCheck,
   Activity,
   AlertTriangle
-} from "lucide-react";
+} from "@/components/LucideIcons";
 
 export default async function PlatformAdminDashboard() {
   const session = await getSession();

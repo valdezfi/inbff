@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import VerifyEmailClient from "./VerifyEmailClient";
-import { Loader2 } from "lucide-react";
+import { Loader2 } from "@/components/LucideIcons";
 
 export default function VerifyEmailPage() {
   return (

@@ -60,6 +60,8 @@ function getJson(): { read: () => DB; tx: <T>(fn: (db: DB) => T) => Promise<T> }
       users: [], stores: [], products: [], programs: [],
       programProducts: [], affiliates: [], applications: [],
       clicks: [], orders: [], commissions: [],
+      sourcingJobs: [], sourcingProfiles: [], sourcingMatches: [],
+      sourcingContacts: [], sourcingInvites: [], sourcingSuppressions: [],
     });
 
     const readDb = (): DB => {
@@ -89,6 +91,15 @@ function getJson(): { read: () => DB; tx: <T>(fn: (db: DB) => T) => Promise<T> }
   }
   return { read: _jsonDb!, tx: _jsonTx! };
 }
+
+/** Shared storage primitives for the program sourcing module. */
+export const sourcingStorage = {
+  mysql: useMySQL,
+  query: q,
+  execute: exec,
+  readJson: () => getJson().read(),
+  jsonTransaction: <T>(fn: (data: DB) => T) => getJson().tx(fn),
+};
 
 /** @deprecated use async helpers — only valid without MySQL */
 export function read(): DB {

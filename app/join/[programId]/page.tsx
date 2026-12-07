@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { db } from "@/lib/db";
 import JoinForm from "./JoinForm";
-import { Percent, Store } from "lucide-react";
+import { Percent, Store } from "@/components/LucideIcons";
 
 export default async function JoinProgramPage({
   params,

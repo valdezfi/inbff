@@ -15,7 +15,7 @@ import {
   Clock,
   CheckCircle2,
   Zap,
-} from "lucide-react";
+} from "@/components/LucideIcons";
 
 export default async function DashboardOverview() {
   const session = await getSession();

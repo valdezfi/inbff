@@ -3,7 +3,7 @@ import { getSession } from "@/lib/auth";
 import { db } from "@/lib/db";
 import NewProgramForm from "./NewProgramForm";
 import Link from "next/link";
-import { ArrowLeft, Plus } from "lucide-react";
+import { ArrowLeft, Plus } from "@/components/LucideIcons";
 
 export default async function NewProgramPage({
   searchParams,

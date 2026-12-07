@@ -5,7 +5,7 @@ import CopyField from "@/components/CopyField";
 import {
   TrendingUp, MousePointer, ShoppingBag, ExternalLink,
   Plus, CheckCircle2, PauseCircle, Sparkles, Link2,
-} from "lucide-react";
+} from "@/components/LucideIcons";
 
 export default async function AffiliateProgramsPage() {
   const session    = await getSession();

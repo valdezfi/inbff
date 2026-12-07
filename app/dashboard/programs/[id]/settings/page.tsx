@@ -3,7 +3,7 @@ import Link from "next/link";
 import { getSession } from "@/lib/auth";
 import { db } from "@/lib/db";
 import ProgramSettingsForm from "./ProgramSettingsForm";
-import { ArrowLeft, Settings } from "lucide-react";
+import { ArrowLeft, Settings } from "@/components/LucideIcons";
 
 type Ctx = { params: Promise<{ id: string }> };
 
