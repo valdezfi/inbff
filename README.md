@@ -93,10 +93,40 @@ Copy `.env.example` to `.env.local` and fill in values:
 | `MAILGUN_API_KEY` | Email | Mailgun private API key. If unset, emails are logged to stdout. |
 | `MAILGUN_DOMAIN` | Email | Your verified Mailgun sending domain. |
 | `MAILGUN_FROM` | Email | From address shown to recipients. |
+| `GEMINI_API_KEY` | Creator sourcing | Plans creator searches and qualifies public profiles. |
+| `YOUTUBE_API_KEY` | YouTube sourcing | Finds channels and reads recent video performance. |
+| `TAVILY_API_KEY` | Instagram/TikTok sourcing | Finds public creator profile URLs. |
+| `HUNTER_API_KEY` | Optional enrichment | Looks for a business contact on an explicitly sourced creator website. |
+| `INNGEST_EVENT_KEY` | Creator automation | Sends background search and invite events. |
+| `INNGEST_SIGNING_KEY` | Creator automation | Verifies the Inngest function endpoint. |
 
 ---
 
 ## Setting up MySQL
+
+### Creator automation on an existing database
+
+The creator automation adds six tables and leaves the existing affiliate
+tables intact. Apply the additive migration before using **Find creators**:
+
+```bash
+node scripts/migrate-sourcing.mjs
+```
+
+Set `MYSQL_URL` and the provider keys above on the InBFF deployment. Configure
+the Inngest endpoint at `/api/inngest` and set `NEXT_PUBLIC_APP_URL` to the
+public HTTPS origin. Set `MAILGUN_API_KEY`, `MAILGUN_DOMAIN`, and `MAILGUN_FROM`
+to send selected creators an invitation. Invitations are never recorded as
+sent when Mailgun is unconfigured.
+
+From a brand program page, open **Find creators**, enter target audience
+countries, languages, niches, and platforms, and start a search. The shortlist
+uses saved profiles first and adds public provider results when needed. Review
+the profile and evidence, then choose **Invite creator**. Only a public business
+contact can be used for the invitation; the address is withheld from the brand
+UI. The creator receives a program link and an opt-out link. Audience country
+breakdowns require analytics shared by the creator and are not inferred from
+public search results.
 
 Run `schema/schema.sql` against a fresh database once to create all tables
 (docker-compose does this automatically via `docker-entrypoint-initdb.d`):

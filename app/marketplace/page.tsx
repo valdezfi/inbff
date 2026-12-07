@@ -4,7 +4,7 @@ import { db } from "@/lib/db";
 import { getSession } from "@/lib/auth";
 import { Nav } from "@/app/components/landing/Nav";
 import { Footer } from "@/app/components/landing/Footer";
-import { Search, SlidersHorizontal, Users, Clock, TrendingUp, ArrowRight, Tag } from "lucide-react";
+import { Search, SlidersHorizontal, Users, Clock, TrendingUp, ArrowRight, Tag } from "@/components/LucideIcons";
 import type { MarketplaceProgram } from "@/lib/types";
 
 export const metadata: Metadata = {

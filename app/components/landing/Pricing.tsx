@@ -1,4 +1,4 @@
-import { Check, Zap, Users } from "lucide-react";
+import { Check, Zap, Users } from "@/components/LucideIcons";
 import Link from "next/link";
 import { SectionReveal } from "./SectionReveal";
 

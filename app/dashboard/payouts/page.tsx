@@ -6,7 +6,7 @@ import BulkPayButton from "./BulkPayButton";
 import {
   CreditCard, Clock, CheckCircle2, TrendingUp, DollarSign,
   Info, AlertCircle,
-} from "lucide-react";
+} from "@/components/LucideIcons";
 
 export default async function PayoutsPage() {
   const session = await getSession();

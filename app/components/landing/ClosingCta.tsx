@@ -1,4 +1,4 @@
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/LucideIcons";
 import Link from "next/link";
 import { SectionReveal } from "./SectionReveal";
 

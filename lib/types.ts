@@ -158,4 +158,10 @@ export interface DB {
   clicks: ReferralClick[];
   orders: Order[];
   commissions: Commission[];
+  sourcingJobs: import('./sourcing/types').SourcingJob[];
+  sourcingProfiles: import('./sourcing/types').SourcingProfile[];
+  sourcingMatches: import('./sourcing/types').SourcingMatchRecord[];
+  sourcingContacts: import('./sourcing/types').SourcingContactRecord[];
+  sourcingInvites: import('./sourcing/types').SourcingInvite[];
+  sourcingSuppressions: import('./sourcing/types').SourcingSuppression[];
 }

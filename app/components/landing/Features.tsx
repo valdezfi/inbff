@@ -1,4 +1,4 @@
-import { Zap, Shield, BarChart2, ArrowUpRight } from "lucide-react";
+import { Zap, Shield, BarChart2, ArrowUpRight } from "@/components/LucideIcons";
 import { SectionReveal } from "./SectionReveal";
 
 const cards = [

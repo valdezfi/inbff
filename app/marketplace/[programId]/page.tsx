@@ -6,7 +6,7 @@ import { getSession } from "@/lib/auth";
 import { Nav } from "@/app/components/landing/Nav";
 import { Footer } from "@/app/components/landing/Footer";
 import JoinProgramButton from "./JoinProgramButton";
-import { ArrowLeft, Users, Clock, TrendingUp, Store, Tag } from "lucide-react";
+import { ArrowLeft, Users, Clock, TrendingUp, Store, Tag } from "@/components/LucideIcons";
 
 type Ctx = { params: Promise<{ programId: string }> };
 

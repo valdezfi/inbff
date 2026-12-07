@@ -4,7 +4,7 @@ import { db } from "@/lib/db";
 import {
   Users, Plus, ChevronRight, ArrowRight, MousePointer,
   ShoppingBag, BarChart3, Sparkles,
-} from "lucide-react";
+} from "@/components/LucideIcons";
 
 export default async function ProgramsPage() {
   const session = await getSession();

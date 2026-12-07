@@ -14,7 +14,7 @@ afterEach(() => { vi.restoreAllMocks(); vi.unstubAllEnvs(); rmSync(directory, { 
 
 it('creates one commission when the same order arrives concurrently', async () => {
   const { createCommission, read } = await import('./db');
-  const input = { orderId: 'order', affiliateId: 'affiliate', programId: 'program', amount: 9, rate: 10, status: 'pending' as const };
+  const input = { orderId: 'order', affiliateId: 'affiliate', programId: 'program', amount: 9, platformFee: 0, rate: 10, status: 'pending' as const };
   const results = await Promise.all([createCommission({ ...input, id: 'one' }), createCommission({ ...input, id: 'two' })]);
   expect(read().commissions).toHaveLength(1);
   expect(results[0].id).toBe(results[1].id);
